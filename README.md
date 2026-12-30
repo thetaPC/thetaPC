@@ -1,8 +1,6 @@
 # Hi, I'm Maria
 
-I'm a software engineer working on [Ionic Framework](https://github.com/ionic-team/ionic-framework),
-an open-source UI toolkit for iOS, Android and the web. I build components that
-work across Angular, React and Vue, and with screen readers.
+I'm a software engineer on Ionic's UI open source team, where I work on [Ionic Framework](https://github.com/ionic-team/ionic-framework), a toolkit for building iOS, Android and web apps. I build components that work across Angular, React and Vue, and with screen readers.
 
 **600+ merged PRs and nearly 1,000 PRs reviewed** across Ionic Framework and its docs since 2023.
 
