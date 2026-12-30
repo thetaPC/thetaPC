@@ -6,6 +6,12 @@ work across Angular, React and Vue, and with screen readers.
 
 **600+ merged PRs and nearly 1,000 PRs reviewed** across Ionic Framework and its docs since 2023.
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-C3002F?logo=angular&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-35495E?logo=vuedotjs&logoColor=4FC08D)
+![Playwright](https://img.shields.io/badge/Playwright-2B7A0B)
+
 ### Selected work
 - **Features:** [rich content in select options](https://github.com/ionic-team/ionic-framework/pull/31241), [drag events for modals](https://github.com/ionic-team/ionic-framework/pull/30962), [tabs without a router in Angular](https://github.com/ionic-team/ionic-framework/pull/29786)
 - **Accessibility:** [validation errors announced on time](https://github.com/ionic-team/ionic-framework/pull/30714), [focus kept inside modals and popovers](https://github.com/ionic-team/ionic-framework/pull/31755)
