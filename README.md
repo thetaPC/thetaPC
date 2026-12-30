@@ -1,5 +1,18 @@
-- 👋 Hi, I’m [@thetaPC](https://github.com/thetaPC) aka Maria
-- 👀 I’m interested in Web Development
-- 🌱 I’m currently learning Next.js and React
-- 💞️ I’m looking to collaborate on chat systems
-- 📫 How to reach me: Twitter [@this__maria](https://twitter.com/this__maria) / LinkedIn [Maria Loza](https://www.linkedin.com/in/maria-loza)
+# Hi, I'm Maria
+
+I'm a software engineer working on [Ionic Framework](https://github.com/ionic-team/ionic-framework),
+an open-source UI toolkit for iOS, Android and the web. I build components that
+work across Angular, React and Vue, and with screen readers.
+
+**600+ merged PRs and nearly 1,000 PRs reviewed** across Ionic Framework and its docs since 2023.
+
+### Selected work
+- **Features:** [rich content in select options](https://github.com/ionic-team/ionic-framework/pull/31241), [drag events for modals](https://github.com/ionic-team/ionic-framework/pull/30962), [tabs without a router in Angular](https://github.com/ionic-team/ionic-framework/pull/29786)
+- **Accessibility:** [validation errors announced on time](https://github.com/ionic-team/ionic-framework/pull/30714), [focus kept inside modals and popovers](https://github.com/ionic-team/ionic-framework/pull/31755)
+- **Design systems:** [recipes and tokens for button](https://github.com/ionic-team/ionic-framework/pull/31628) and many other components
+
+### Side project
+[redstring](https://github.com/thetaPC/redstring): an interactive evidence board that
+stays in sync with a podcast episode. React, TypeScript, Playwright.
+
+[Website](https://mariadev.com) · [LinkedIn](https://www.linkedin.com/in/mariahutt)
